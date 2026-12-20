@@ -1,0 +1,15 @@
+Reference,Quantity,Value,Description,Footprint,Unit price (USD),Total (USD),Price source or note
+U1,1,TLC555CP,CMOS 555 timer,DIP-8_W7.62mm,1.40,1.40,https://www.digikey.com/en/products/detail/texas-instruments/TLC555CP/277502
+U2,1,CD4017BE,Decade counter,DIP-16_W7.62mm,1.22,1.22,https://www.tme.eu/en/details/cd4017be/counters-dividers/texas-instruments/
+D1-D10,10,Red LED,3mm through-hole LED,LED_D3.0mm,0.10,1.00,Budget estimate
+R1,1,1k,Axial resistor 1/4W,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,0.05,0.05,Budget estimate
+R2,1,10k,Axial resistor 1/4W,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,0.05,0.05,Budget estimate
+R3,1,2.2k,Axial resistor 1/4W,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,0.05,0.05,Budget estimate
+RV1,1,100k,3296W-1-104LF trimmer,Potentiometer_Bourns_3296W_Vertical,2.73,2.73,https://www.digikey.com/en/products/detail/bourns-inc/3296W-1-104LF/1088046
+C1,1,10uF,Electrolytic capacitor 16V or greater,CP_Radial_D5.0mm_P2.00mm,0.15,0.15,Budget estimate
+C2,1,10nF,Ceramic capacitor,C_Disc_D5.0mm_W2.5mm_P2.50mm,0.10,0.10,Budget estimate
+"C3,C4",2,100nF,Ceramic capacitor,C_Disc_D5.0mm_W2.5mm_P2.50mm,0.10,0.20,Budget estimate
+J1,1,2-pin socket,5V supply connector,PinSocket_1x02_P2.54mm_Vertical,0.15,0.15,Budget estimate
+SW1,1,2-pin header,Connection for external switch,PinHeader_1x02_P2.54mm_Vertical,0.10,0.10,Budget estimate
+External,1,SPST switch,Wire-connected power switch,Off-board,0.30,0.30,Budget estimate
+TOTAL,,,,,,7.50,Estimated parts for one board; excludes shipping and power supply
